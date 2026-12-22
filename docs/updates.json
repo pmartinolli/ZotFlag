@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "zotflag@pmartinolli.github.io": {
+      "updates": [
+        {
+          "version": "1.4.0",
+          "update_link": "https://pmartinolli.github.io/ZotFlag/zotflag-1.4.0.xpi",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "6.999",
+              "strict_max_version": "11.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
